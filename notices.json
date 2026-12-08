@@ -1,1 +1,177 @@
-{"notices":[]}
+{
+  "notices": [
+    {
+      "date": "2026-12-04",
+      "sections": [
+        {
+          "scope": "all",
+          "title": {
+            "ko": "2649주 12/4(금) TBM+ 필수홍보사항",
+            "en": "Week 2649, 12/4 (Fri): Mandatory TBM+ notices",
+            "ne": "2649 हप्ता 12/4 (शुक्रबार) TBM+ अनिवार्य सूचना",
+            "vi": "Tuần 2649, 12/4 (thứ Sáu): Thông báo bắt buộc TBM+",
+            "my": "2649 ပတ် 12/4 (သောကြာ) TBM+ မဖြစ်မနေ အသိပေးချက်များ",
+            "uz": "2649-hafta 12/4 (juma): TBM+ majburiy e’lonlari",
+            "km": "សប្តាហ៍ 2649 ថ្ងៃ 12/4 (សុក្រ) សេចក្តីជូនដំណឹងចាំបាច់ TBM+"
+          },
+          "body": {
+            "ko": "본 홍보사항은 TBM+시 반장님께서 직접 읽어주세요.\n(상) : 상선만 해당\n(특) : 특수선만 해당",
+            "en": "Team leaders must personally read these notices during TBM+.\n(상): Merchant ships only\n(특): Special ships only",
+            "ne": "TBM+ को समयमा टोली प्रमुखले यी सूचना आफैं पढेर सुनाउनुहोस्।\n(상): व्यापारिक जहाज मात्र\n(특): विशेष जहाज मात्र",
+            "vi": "Tổ trưởng phải trực tiếp đọc các thông báo này trong TBM+.\n(상): Chỉ tàu thương mại\n(특): Chỉ tàu đặc chủng",
+            "my": "TBM+ အချိန်တွင် အဖွဲ့ခေါင်းဆောင်က ဤအသိပေးချက်များကို ကိုယ်တိုင် ဖတ်ပြပါ။\n(상): ကုန်သွယ်သင်္ဘောများသာ\n(특): အထူးသင်္ဘောများသာ",
+            "uz": "TBM+ vaqtida brigada boshlig‘i ushbu e’lonlarni shaxsan o‘qib bersin.\n(상): Faqat savdo kemalari\n(특): Faqat maxsus kemalar",
+            "km": "ក្នុងពេល TBM+ ប្រធានក្រុមត្រូវអានសេចក្តីជូនដំណឹងទាំងនេះដោយផ្ទាល់។\n(상)៖ សម្រាប់នាវាពាណិជ្ជកម្មប៉ុណ្ណោះ\n(특)៖ សម្រាប់នាវាពិសេសប៉ុណ្ណោះ"
+          }
+        },
+        {
+          "scope": "all",
+          "title": {
+            "ko": "한화오션 IIF 비전(선포된 미래)",
+            "en": "Hanwha Ocean IIF vision (Declared future)",
+            "ne": "Hanwha Ocean IIF दृष्टिकोण (घोषित भविष्य)",
+            "vi": "Tầm nhìn IIF của Hanwha Ocean (Tương lai đã tuyên bố)",
+            "my": "Hanwha Ocean IIF မျှော်မှန်းချက် (ကြေညာထားသော အနာဂတ်)",
+            "uz": "Hanwha Ocean IIF maqsadi (E’lon qilingan kelajak)",
+            "km": "ចក្ខុវិស័យ IIF របស់ Hanwha Ocean (អនាគតដែលបានប្រកាស)"
+          },
+          "body": {
+            "ko": "• 모두가 출근한 모습 그대로 퇴근하고 누구에게나 자랑과 자부심이 되는 조선소",
+            "en": "• A shipyard where everyone returns home in the same condition as they arrived, and which everyone can take pride in.",
+            "ne": "• सबै जना काममा आएजस्तै सकुशल घर फर्कने र सबैले गर्व गर्न सक्ने जहाज निर्माण स्थल।",
+            "vi": "• Nhà máy đóng tàu nơi mọi người trở về nhà nguyên vẹn như khi đến làm việc và là niềm tự hào của tất cả mọi người.",
+            "my": "• လူတိုင်း အလုပ်လာစဉ်ကအတိုင်း ဘေးကင်းစွာ အိမ်ပြန်နိုင်ပြီး လူတိုင်း ဂုဏ်ယူနိုင်သော သင်္ဘောကျင်း။",
+            "uz": "• Har kim ishga kelgan holatida sog‘-salomat uyiga qaytadigan va barchaga faxr bag‘ishlaydigan kemasozlik zavodi.",
+            "km": "• កន្លែងផលិតនាវាដែលមនុស្សគ្រប់រូបត្រឡប់ទៅផ្ទះដោយសុវត្ថិភាពដូចពេលមកធ្វើការ និងជាមោទនភាពរបស់មនុស្សគ្រប់រូប។"
+          }
+        },
+        {
+          "scope": "merchant",
+          "title": {
+            "ko": "(상)생산2담당 그라운드룰",
+            "en": "Merchant ships: Production 2 ground rules",
+            "ne": "व्यापारिक जहाज: उत्पादन 2 का आधारभूत नियम",
+            "vi": "Tàu thương mại: Quy tắc cơ bản của bộ phận sản xuất 2",
+            "my": "ကုန်သွယ်သင်္ဘော: ထုတ်လုပ်ရေး 2 အခြေခံစည်းမျဉ်းများ",
+            "uz": "Savdo kemalari: 2-ishlab chiqarish bo‘limining asosiy qoidalari",
+            "km": "នាវាពាណិជ្ជកម្ម៖ វិធានមូលដ្ឋានផ្នែកផលិតកម្ម 2"
+          },
+          "body": {
+            "ko": "• 나, 가족과의 약속: 작업 착수 전 TBJSA 활동\n• 공유와 소통: 위험은 즉시 알림, 조치는 신속하게\n• 즉시 멈춤: 안전하지 않으면 즉시 멈춤\n• 기본 준수: 작업 후 반드시 정리정돈 실시",
+            "en": "• Promise to myself and my family: Conduct TBJSA before starting work.\n• Sharing and communication: Report hazards immediately and take prompt action.\n• Stop immediately: Stop work immediately if unsafe.\n• Follow the basics: Always tidy up after work.",
+            "ne": "• आफू र परिवारसँगको वाचा: काम सुरु गर्नुअघि TBJSA गर्नुहोस्।\n• सूचना र संवाद: खतरा तुरुन्त जानकारी दिनुहोस् र छिटो उपाय अपनाउनुहोस्।\n• तुरुन्त रोक्नुहोस्: असुरक्षित भए काम तुरुन्त रोक्नुहोस्।\n• आधारभूत नियम: कामपछि अनिवार्य रूपमा सरसफाइ र सामान व्यवस्थित गर्नुहोस्।",
+            "vi": "• Cam kết với bản thân và gia đình: Thực hiện TBJSA trước khi bắt đầu công việc.\n• Chia sẻ và giao tiếp: Báo ngay nguy cơ, xử lý nhanh chóng.\n• Dừng ngay: Nếu không an toàn, phải dừng ngay.\n• Tuân thủ cơ bản: Bắt buộc dọn dẹp, sắp xếp sau khi làm việc.",
+            "my": "• မိမိနှင့် မိသားစုအတွက် ကတိ: အလုပ်မစမီ TBJSA ဆောင်ရွက်ပါ။\n• မျှဝေခြင်းနှင့် ဆက်သွယ်ခြင်း: အန္တရာယ်ကို ချက်ချင်း အသိပေးပြီး အမြန်ဆုံး အရေးယူပါ။\n• ချက်ချင်းရပ်ပါ: မလုံခြုံလျှင် အလုပ်ကို ချက်ချင်းရပ်ပါ။\n• အခြေခံစည်းကမ်း: အလုပ်ပြီးတိုင်း မဖြစ်မနေ ရှင်းလင်းစီစဉ်ပါ။",
+            "uz": "• O‘zim va oilamga va’da: Ishni boshlashdan oldin TBJSA o‘tkazing.\n• Axborot almashish va muloqot: Xavf haqida darhol xabar bering, tezkor chora ko‘ring.\n• Darhol to‘xtash: Ish xavfsiz bo‘lmasa, darhol to‘xtating.\n• Asosiy qoidalarga rioya: Ishdan keyin albatta joyni yig‘ishtiring.",
+            "km": "• ការសន្យាចំពោះខ្លួនឯង និងគ្រួសារ៖ អនុវត្ត TBJSA មុនចាប់ផ្តើមការងារ។\n• ការចែករំលែក និងទំនាក់ទំនង៖ រាយការណ៍គ្រោះថ្នាក់ភ្លាមៗ និងចាត់វិធានការរហ័ស។\n• បញ្ឈប់ភ្លាមៗ៖ បើមិនមានសុវត្ថិភាព ត្រូវបញ្ឈប់ការងារភ្លាមៗ។\n• គោរពវិធានមូលដ្ឋាន៖ ត្រូវសម្អាត និងរៀបចំឱ្យមានរបៀបក្រោយធ្វើការ។"
+          }
+        },
+        {
+          "scope": "special",
+          "title": {
+            "ko": "(특)특수선생산담당 그라운드룰",
+            "en": "Special ship production ground rules",
+            "ne": "विशेष जहाज उत्पादनका आधारभूत नियम",
+            "vi": "Quy tắc cơ bản của bộ phận sản xuất tàu đặc chủng",
+            "my": "အထူးသင်္ဘော ထုတ်လုပ်ရေး အခြေခံစည်းမျဉ်းများ",
+            "uz": "Maxsus kemalar ishlab chiqarish bo‘limining asosiy qoidalari",
+            "km": "វិធានមូលដ្ឋានផ្នែកផលិតនាវាពិសេស"
+          },
+          "body": {
+            "ko": "• 상호존중: 내가 먼저 웃으며 인사하기\n• 공감: 내가 먼저 들어주기\n• 동기부여: 내가 먼저 칭찬하기",
+            "en": "• Mutual respect: Be the first to smile and greet others.\n• Empathy: Be the first to listen.\n• Motivation: Be the first to praise others.",
+            "ne": "• पारस्परिक सम्मान: आफैं पहिले मुस्कुराएर अभिवादन गर्नुहोस्।\n• सहानुभूति: आफैं पहिले अरूको कुरा सुन्नुहोस्।\n• प्रेरणा: आफैं पहिले अरूको प्रशंसा गर्नुहोस्।",
+            "vi": "• Tôn trọng lẫn nhau: Chủ động mỉm cười và chào hỏi trước.\n• Đồng cảm: Chủ động lắng nghe trước.\n• Động viên: Chủ động khen ngợi trước.",
+            "my": "• အပြန်အလှန်လေးစားမှု: မိမိက အရင်ပြုံး၍ နှုတ်ဆက်ပါ။\n• စာနာမှု: မိမိက အရင် နားထောင်ပေးပါ။\n• အားပေးမှု: မိမိက အရင် ချီးကျူးပါ။",
+            "uz": "• O‘zaro hurmat: Birinchi bo‘lib tabassum bilan salomlashing.\n• Hamdardlik: Birinchi bo‘lib tinglang.\n• Rag‘batlantirish: Birinchi bo‘lib maqtang.",
+            "km": "• ការគោរពគ្នា៖ ញញឹម និងសួរសុខទុក្ខមុនគេ។\n• ការយល់ចិត្ត៖ ស្តាប់អ្នកដទៃមុនគេ។\n• ការលើកទឹកចិត្ត៖ សរសើរអ្នកដទៃមុនគេ។"
+          }
+        },
+        {
+          "scope": "all",
+          "title": {
+            "ko": "개선요구서 및 사고사례",
+            "en": "Improvement requests and accident cases",
+            "ne": "सुधार अनुरोध र दुर्घटनाका घटना",
+            "vi": "Yêu cầu cải thiện và các trường hợp tai nạn",
+            "my": "ပြုပြင်တိုးတက်ရေး တောင်းဆိုချက်နှင့် မတော်တဆမှုဖြစ်ရပ်များ",
+            "uz": "Yaxshilash talablari va baxtsiz hodisalar",
+            "km": "សំណើកែលម្អ និងករណីគ្រោះថ្នាក់"
+          },
+          "body": {
+            "ko": "• (즉실천)안전보호구 미착용\n* 12/1(화) 11:00, H.7063 전동기실\n* 보온구역내 작업시 마스크 착용",
+            "en": "• (Corrected immediately on site) Failure to wear personal protective equipment\n* 12/1 (Tue) 11:00, H.7063 electric motor room\n* Wear a mask when working in insulation areas.",
+            "ne": "• (स्थलमै तुरुन्त सुधार गरिएको) व्यक्तिगत सुरक्षा उपकरण नलगाएको\n* 12/1 (मंगलबार) 11:00, H.7063 विद्युतीय मोटर कक्ष\n* इन्सुलेसन क्षेत्रमा काम गर्दा मास्क लगाउनुहोस्।",
+            "vi": "• (Đã khắc phục ngay tại hiện trường) Không sử dụng phương tiện bảo vệ cá nhân\n* 12/1 (thứ Ba) 11:00, phòng động cơ điện H.7063\n* Đeo khẩu trang khi làm việc trong khu vực cách nhiệt.",
+            "my": "• (လုပ်ငန်းခွင်တွင် ချက်ချင်း ပြုပြင်ဖြေရှင်းပြီး) တစ်ကိုယ်ရေကာကွယ်ရေးပစ္စည်း မဝတ်ဆင်ခြင်း\n* 12/1 (အင်္ဂါ) 11:00, H.7063 လျှပ်စစ်မော်တာခန်း\n* အပူကာပစ္စည်း တပ်ဆင်ရာဧရိယာတွင် အလုပ်လုပ်စဉ် နှာခေါင်းစည်း ဝတ်ဆင်ပါ။",
+            "uz": "• (Joyida darhol bartaraf etilgan) Shaxsiy himoya vositalari taqilmagan\n* 12/1 (seshanba) 11:00, H.7063 elektr dvigatel xonasi\n* Issiqlik izolyatsiyasi hududida ishlaganda niqob taqing.",
+            "km": "• (បានកែតម្រូវភ្លាមៗនៅកន្លែងធ្វើការ) មិនពាក់ឧបករណ៍ការពារផ្ទាល់ខ្លួន\n* 12/1 (អង្គារ) 11:00, បន្ទប់ម៉ូទ័រអគ្គិសនី H.7063\n* ត្រូវពាក់ម៉ាស់ពេលធ្វើការនៅតំបន់ដំឡើងសម្ភារៈអ៊ីសូឡង់កម្ដៅ។"
+          }
+        },
+        {
+          "scope": "all",
+          "title": {
+            "ko": "안전 홍보사항",
+            "en": "Safety notices",
+            "ne": "सुरक्षा सूचना",
+            "vi": "Thông báo an toàn",
+            "my": "ဘေးကင်းရေး အသိပေးချက်များ",
+            "uz": "Xavfsizlik e’lonlari",
+            "km": "សេចក្តីជូនដំណឹងសុវត្ថិភាព"
+          },
+          "body": {
+            "ko": "• 번선 끝단부 마감처리 철저\n• 호스 및 케이블류 전장케이블, 소형관에 고박하지 말것\n• 통행금지구역 임의 출입 금지\n* 작업만 안하면 되는게 아니라 호스 설치/철거, 현장확인 등 일체 금지\n• 통행장치 없는 곳 뛰어내리거나 타고 올라가 넘어다니는 행위 절대 금지\n• 연말 음주 집중 단속(불시)\n* 혈중알콜농도 ~0.02% 경고\n* 0.02%~0.03% 시정서, 2시간 후 재측정\n* 0.03%~ 시정서, 귀가조치\n• 승하선증 관리 철저\n• 사용/보관중인 호스류 상태 점검 및 교체, 실명제 부착",
+            "en": "• Ensure all ends of steel tying wires are properly finished.\n• Do not secure hoses or cables to shipboard electrical cables or small pipes.\n• Unauthorized entry into restricted passage areas is prohibited.\n* Not only work but also hose installation/removal, site checks and all other activities are prohibited.\n• Never jump down, climb up or cross where no access facilities are provided.\n• Intensive year-end alcohol checks (unannounced)\n* Blood alcohol concentration ~0.02%: Warning\n* 0.02%~0.03%: Corrective notice, retest after 2 hours\n* 0.03%~: Corrective notice, sent home\n• Strictly manage boarding/disembarking passes.\n• Inspect and replace hoses in use or storage, and attach real-name identification labels.",
+            "ne": "• बाँध्ने फलामे तारका टुप्पाहरू राम्ररी सुरक्षित बनाउनुहोस्।\n• होस र केबलहरू जहाजका विद्युतीय केबल वा साना पाइपमा नबाँध्नुहोस्।\n• आवतजावत निषेध क्षेत्रमा अनुमति बिना प्रवेश निषेध छ।\n* काम मात्र होइन, होस जडान/हटाउने, कार्यस्थल जाँच लगायत सबै गतिविधि निषेध छन्।\n• आवतजावत गर्ने सुविधा नभएको ठाउँमा हाम फालेर तल झर्ने, चढ्ने वा पार गर्ने काम पूर्ण निषेध छ।\n• वर्षान्तमा मदिरा सेवनको कडा जाँच (अचानक)\n* रगतमा अल्कोहलको मात्रा ~0.02%: चेतावनी\n* 0.02%~0.03%: सुधार सूचना, 2 घण्टापछि पुनः जाँच\n* 0.03%~: सुधार सूचना, घर पठाइने\n• जहाज चढ्ने/ओर्लने पासको कडा व्यवस्थापन गर्नुहोस्।\n• प्रयोग वा भण्डारणमा रहेका होसको अवस्था जाँच गरी बदल्नुहोस् र वास्तविक नामको लेबल लगाउनुहोस्।",
+            "vi": "• Xử lý kỹ các đầu dây thép buộc.\n• Không buộc cố định ống mềm hoặc cáp vào cáp điện tàu hay ống nhỏ.\n• Cấm tự ý vào khu vực cấm đi lại.\n* Không chỉ cấm làm việc mà còn cấm mọi hoạt động như lắp/tháo ống mềm, kiểm tra hiện trường.\n• Tuyệt đối cấm nhảy xuống, leo lên hoặc trèo qua nơi không có phương tiện đi lại.\n• Tăng cường kiểm tra nồng độ cồn cuối năm (đột xuất)\n* Nồng độ cồn trong máu ~0.02%: Cảnh cáo\n* 0.02%~0.03%: Phiếu yêu cầu khắc phục, đo lại sau 2 giờ\n* 0.03%~: Phiếu yêu cầu khắc phục, cho về nhà\n• Quản lý nghiêm thẻ lên/xuống tàu.\n• Kiểm tra tình trạng và thay thế ống mềm đang sử dụng/lưu kho, gắn nhãn tên thật.",
+            "my": "• ချည်နှောင်ရာတွင်သုံးသော သံဝါယာကြိုး အစွန်းများကို သေချာစွာ အန္တရာယ်ကင်းအောင် ပြုလုပ်ပါ။\n• ပိုက်ပျော့များနှင့် ကေဘယ်များကို သင်္ဘောလျှပ်စစ်ကေဘယ်များ သို့မဟုတ် ပိုက်ငယ်များတွင် ချည်နှောင်မထားရ။\n• ဖြတ်သန်းသွားလာခွင့် ပိတ်ထားသော နေရာသို့ ခွင့်ပြုချက်မရှိဘဲ မဝင်ရ။\n* အလုပ်လုပ်ခြင်းသာမက ပိုက်ပျော့ တပ်ဆင်/ဖြုတ်သိမ်းခြင်း၊ လုပ်ငန်းခွင်စစ်ဆေးခြင်း အပါအဝင် အားလုံးကို တားမြစ်သည်။\n• သွားလာရန် စီစဉ်ပေးထားသော အတက်အဆင်းနှင့် ဖြတ်သန်းရေး ကိရိယာများ မရှိသည့်နေရာတွင် ခုန်ချခြင်း၊ တက်ခြင်း၊ ကျော်ဖြတ်ခြင်း လုံးဝမပြုရ။\n• နှစ်ကုန် အရက်သောက်ထားမှု အထူးစစ်ဆေးခြင်း (ကြိုတင်အသိမပေးဘဲ)\n* သွေးတွင်း အရက်ပါဝင်နှုန်း ~0.02%: သတိပေးခြင်း\n* 0.02%~0.03%: ပြုပြင်ရန် အကြောင်းကြားစာ၊ 2 နာရီအကြာ ပြန်လည်တိုင်းတာခြင်း\n* 0.03%~: ပြုပြင်ရန် အကြောင်းကြားစာ၊ အိမ်ပြန်စေခြင်း\n• သင်္ဘောတက်/ဆင်းခွင့်ကတ်ကို သေချာစွာ စီမံပါ။\n• အသုံးပြုနေသော/သိုလှောင်ထားသော ပိုက်ပျော့များ၏ အခြေအနေကို စစ်ဆေး၍ လဲလှယ်ပါ၊ အမည်ရင်းတံဆိပ် ကပ်ပါ။",
+            "uz": "• Bog‘lash uchun ishlatiladigan po‘lat simlarning uchlarini puxta xavfsiz holatga keltiring.\n• Shlang va kabellarni kema elektr kabellari yoki kichik quvurlarga bog‘lab mahkamlamang.\n• O‘tish taqiqlangan hududlarga ruxsatsiz kirish taqiqlanadi.\n* Faqat ish bajarish emas, shlanglarni o‘rnatish/yechish, ish joyini tekshirish va boshqa barcha harakatlar taqiqlanadi.\n• O‘tish moslamalari bo‘lmagan joylarda sakrab tushish, tirmashib chiqish yoki oshib o‘tish qat’iyan taqiqlanadi.\n• Yil oxirida alkogol iste’molini kuchaytirilgan tekshirish (ogohlantirishsiz)\n* Qondagi alkogol miqdori ~0.02%: Ogohlantirish\n* 0.02%~0.03%: Tuzatish talabnomasi, 2 soatdan keyin qayta o‘lchash\n* 0.03%~: Tuzatish talabnomasi, uyga jo‘natish\n• Kemaga chiqish/tushish ruxsatnomalarini qat’iy nazorat qiling.\n• Ishlatilayotgan yoki saqlanayotgan shlanglarning holatini tekshiring va almashtiring, haqiqiy ism yozilgan yorliqni yopishtiring.",
+            "km": "• ត្រូវរៀបចំចុងខ្សែដែកចងឱ្យមានសុវត្ថិភាពយ៉ាងម៉ត់ចត់។\n• ហាមចងទុយោ ឬខ្សែកាបភ្ជាប់នឹងខ្សែកាបអគ្គិសនីនាវា ឬបំពង់តូចៗ។\n• ហាមចូលតំបន់ហាមឃាត់ការឆ្លងកាត់ដោយគ្មានការអនុញ្ញាត។\n* មិនត្រឹមតែហាមធ្វើការទេ គឺហាមសកម្មភាពទាំងអស់ រួមទាំងដំឡើង/រុះរើទុយោ និងពិនិត្យកន្លែងធ្វើការ។\n• ហាមដាច់ខាតលោតចុះ ឡើងតោង ឬឆ្លងកាត់កន្លែងដែលគ្មានឧបករណ៍សម្រាប់ធ្វើដំណើរឆ្លងកាត់។\n• ការត្រួតពិនិត្យការផឹកស្រាយ៉ាងតឹងរ៉ឹងនៅចុងឆ្នាំ (ដោយមិនជូនដំណឹងជាមុន)\n* កំហាប់អាល់កុលក្នុងឈាម ~0.02%៖ ព្រមាន\n* 0.02%~0.03%៖ លិខិតតម្រូវឱ្យកែតម្រូវ វាស់ម្តងទៀតក្រោយ 2 ម៉ោង\n* 0.03%~៖ លិខិតតម្រូវឱ្យកែតម្រូវ បញ្ជូនឱ្យទៅផ្ទះ\n• គ្រប់គ្រងបណ្ណឡើង/ចុះនាវាឱ្យបានម៉ត់ចត់។\n• ពិនិត្យស្ថានភាព និងប្តូរទុយោដែលកំពុងប្រើ ឬរក្សាទុក ហើយបិទស្លាកឈ្មោះពិត។"
+          }
+        },
+        {
+          "scope": "special",
+          "title": {
+            "ko": "안전 홍보사항",
+            "en": "Safety notices",
+            "ne": "सुरक्षा सूचना",
+            "vi": "Thông báo an toàn",
+            "my": "ဘေးကင်းရေး အသိပေးချက်များ",
+            "uz": "Xavfsizlik e’lonlari",
+            "km": "សេចក្តីជូនដំណឹងសុវត្ថិភាព"
+          },
+          "body": {
+            "ko": "• (특)작업승인서 허수관리중",
+            "en": "• Special ships: Measures are being taken to minimize work permits that were duly issued but for which no work was performed on the scheduled work date.",
+            "ne": "• विशेष जहाज: विधिवत् जारी भएका तर तोकिएको कार्य मितिमा वास्तविक काम नभएका कार्य अनुमति पत्रहरूको संख्या घटाउने व्यवस्थापन भइरहेको छ।",
+            "vi": "• Tàu đặc chủng: Đang thực hiện các biện pháp quản lý nhằm giảm thiểu số giấy phép làm việc đã được cấp hợp lệ nhưng thực tế không có công việc nào được thực hiện vào ngày làm việc đã định.",
+            "my": "• အထူးသင်္ဘော: စည်းမျဉ်းနှင့်အညီ ထုတ်ပေးထားသော်လည်း သတ်မှတ်ထားသော အလုပ်ရက်တွင် အမှန်တကယ် အလုပ်မလုပ်ခဲ့သည့် အလုပ်ခွင့်ပြုစာများကို အနည်းဆုံးဖြစ်စေရန် စီမံဆောင်ရွက်နေသည်။",
+            "uz": "• Maxsus kemalar: Belgilangan tartibda berilgan, ammo belgilangan ish kunida amalda ish bajarilmagan ish ruxsatnomalari sonini imkon qadar kamaytirish bo‘yicha boshqaruv choralari ko‘rilmoqda.",
+            "km": "• នាវាពិសេស៖ កំពុងអនុវត្តវិធានការគ្រប់គ្រង ដើម្បីកាត់បន្ថយឱ្យបានតិចបំផុតនូវចំនួនលិខិតអនុញ្ញាតការងារដែលបានចេញត្រឹមត្រូវ ប៉ុន្តែមិនមានការអនុវត្តការងារជាក់ស្តែងនៅថ្ងៃធ្វើការដែលបានកំណត់។"
+          }
+        },
+        {
+          "scope": "all",
+          "title": {
+            "ko": "당일 고위험 작업",
+            "en": "High-risk work for the day",
+            "ne": "आजको उच्च जोखिमयुक्त काम",
+            "vi": "Công việc nguy cơ cao trong ngày",
+            "my": "ယနေ့ အန္တရာယ်မြင့် အလုပ်များ",
+            "uz": "Bugungi yuqori xavfli ishlar",
+            "km": "ការងារហានិភ័យខ្ពស់ប្រចាំថ្ងៃ"
+          },
+          "body": {
+            "ko": "• 없음",
+            "en": "• None",
+            "ne": "• छैन",
+            "vi": "• Không có",
+            "my": "• မရှိပါ",
+            "uz": "• Yo‘q",
+            "km": "• គ្មាន"
+          }
+        }
+      ]
+    }
+  ]
+}
